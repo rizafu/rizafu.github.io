@@ -1,62 +1,171 @@
-<!DOCTYPE HTML>
-<!--
-	Identity by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>RizaFu</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<!--[if lte IE 8]><script src="assets/js/html5shiv.js"></script><![endif]-->
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
-		<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-loading">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="RizaFu — This personal page is currently under development." />
+  <meta name="theme-color" content="#141413" />
+  <meta name="color-scheme" content="dark" />
+  <title>Under Development | RizaFu</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #141413;
+      --surface-dot: rgba(255, 255, 255, 0.032);
+      --text-primary: #f5f3ee;
+      --text-secondary: #a8a49b;
+      --text-muted: #8f8b82;
+      --accent: #c8b89d;
+      --hairline: rgba(236, 234, 228, 0.1);
+    }
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+    @media (prefers-contrast: more) {
+      :root {
+        --text-secondary: #d6d3cb;
+        --text-muted: #b8b4aa;
+        --accent: #dfd1b8;
+        --hairline: rgba(236, 234, 228, 0.25);
+      }
+    }
 
-				<!-- Main -->
-					<section id="main">
-						<header>
-							<span class="avatar"><img src="images/avatar.gif" alt="" /></span>
-							<h1>Riza Fathul Uzzy</h1>
-							<p>Android Engineer</p>
-						</header>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
 
-						<footer>
-							<ul class="icons">
-								<li><a href="https://github.com/rizafu" class="fa-github">Github</a></li>
-								<li><a href="https://www.linkedin.com/in/riza-fathul-uzzy/" class="fa-linkedin">Linkedin</a></li>
-								<li><a href="https://medium.com/@rizafu" class="fa-medium">Medium</a></li>
-								<li><a href="https://www.instagram.com/rizafu/" class="fa-instagram">Instagram</a></li>
-								<li><a href="https://telegram.me/rizafu" class="fa-paper-plane">Telegram</a></li>
-								<li><a href="mailto:riza.fathul.uzzy@gmail.com" class="fa-envelope">Email</a></li>
-							</ul>
-						</footer>
-					</section>
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+    }
 
-				<!-- Footer -->
-					<footer id="footer">
-						<ul class="copyright">
-							<li>&copy; RizaFu</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-						</ul>
-					</footer>
+    body {
+      background-color: var(--bg);
+      background-image: radial-gradient(var(--surface-dot) 1px, transparent 0);
+      background-size: 22px 22px;
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(1.75rem, 5vw, 3.5rem);
+    }
 
-			</div>
+    header,
+    footer {
+      width: 100%;
+      max-width: 64rem;
+      margin-inline: auto;
+    }
 
-		<!-- Scripts -->
-			<!--[if lte IE 8]><script src="assets/js/respond.min.js"></script><![endif]-->
-			<script>
-				if ('addEventListener' in window) {
-					window.addEventListener('load', function() { document.body.className = document.body.className.replace(/\bis-loading\b/, ''); });
-					document.body.className += (navigator.userAgent.match(/(MSIE|rv:11\.0)/) ? ' is-ie' : '');
-				}
-			</script>
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
 
-	</body>
+    .status-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      letter-spacing: 0.16em;
+    }
+
+    main {
+      width: 100%;
+      max-width: 32rem;
+      margin: auto;
+      padding-block: 3rem;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    h1 {
+      margin: 0 0 1.25rem;
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      font-size: clamp(2rem, 5.5vw, 3.25rem);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .description {
+      margin: 0 auto;
+      max-width: 26rem;
+      font-size: clamp(0.9375rem, 2vw, 1.0625rem);
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    .divider {
+      width: 2.5rem;
+      height: 1px;
+      margin: 2rem auto 0;
+      background-color: var(--hairline);
+      border: 0;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      main {
+        animation: fade-up 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      @keyframes fade-up {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span>RizaFu</span>
+    <span class="status-tag">WIP</span>
+  </header>
+
+  <main>
+    <p class="eyebrow">Under Development</p>
+    <h1>Rebuilding something simpler.</h1>
+    <p class="description">
+      This personal page is currently offline while a new version is being prepared.
+    </p>
+    <hr class="divider" aria-hidden="true" />
+  </main>
+
+  <footer>
+    <p>&copy; Riza Fathul Uzzy</p>
+  </footer>
+</body>
 </html>
